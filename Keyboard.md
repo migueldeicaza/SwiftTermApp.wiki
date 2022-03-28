@@ -1,0 +1,26 @@
+SwiftTermApp extends the standard iOS keyboard with a custom accessory that provides both some common shortcuts to characters that are used when logging into Unix systems, as well as a couple of important toggles:
+
+![image](https://user-images.githubusercontent.com/36863/160489442-5cb12217-8c44-4804-8943-34566a6c4a31.png)
+
+# ESC key
+
+This sends the escape key to the remote host.   Some applications understand the combination ESC+letter to mean alt-letter or meta-letter.
+
+# Control Key
+
+When you press this key, the next letter entered will be turned into the equivalent control sequence.   So pressing Control then A, will send the control-A sequence to the remote end, and will then automatically revert the state of the control key.
+
+# Arrow keys
+
+The arrow keys are mapped to the cursor keys and can be used for navigation.
+
+# Finger Icon
+
+On the default state of the terminal, motion gestures on the terminal will translate into scrolling the history buffer back and forth, but if you turn on this button, panning gestures will be translated into cursor moving operations.
+
+# Keyboard Icon
+
+The rightmost icon with a keyboard when toggled, will replace the standard iOS keyboard with keys that are frequently used by terminal users:
+
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/36863/160489619-5cfbf40c-0f51-42c9-b783-63e417af7646.png">
+
