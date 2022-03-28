@@ -4,3 +4,4 @@ If this is the first time using SwiftTermApp, check out the [Getting Started wit
 
 * [Managing your SSH Keys](Keys)
 * [Connection Management](Connection-Management)
+* [Keyboard](Keyboard)
