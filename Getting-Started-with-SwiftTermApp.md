@@ -1,5 +1,7 @@
 SwiftTermApp is an SSH client for iOS and iPadOS, and you can use it to connect to remote Linux, Unix, Mac and Windows systems using the SSH protocol.
 
+# Creating a Host
+
 To use SwiftTerm, you start by defining a host that you want to connect to.   This is done by selecting "Hosts" from the launch screen, and then selecting "Add Host".   
 
 <img width="564" alt="image" src="https://user-images.githubusercontent.com/36863/160483727-90e42faa-28f7-4773-af3a-b914004c3c8e.png">
