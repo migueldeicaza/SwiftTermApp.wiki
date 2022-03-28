@@ -2,6 +2,8 @@ SwiftTermApp extends the standard iOS keyboard with a custom accessory that prov
 
 ![image](https://user-images.githubusercontent.com/36863/160489442-5cb12217-8c44-4804-8943-34566a6c4a31.png)
 
+In addition there is a keyboard icon at the top of the navigation bar - that keyboard icon will toggle the visibility of the iOS keyboard on and off, for cases where you need more screen real estate.
+
 # ESC key
 
 This sends the escape key to the remote host.   Some applications understand the combination ESC+letter to mean alt-letter or meta-letter.
