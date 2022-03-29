@@ -1,6 +1,8 @@
 # Selecting Text
 
-To start selecting text, do a long-press (hold the button down) where you want to start the selection and when the context menu appears, choose "Select".   This will by default select the current word.   Use the selection handles to extend the selection.
+To start selecting text, do a long-press (hold the button down) where you want to start the selection and when the context menu appears, choose "Select".   This will by default select the current word.   Use the selection handles to extend the selection:
+
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/36863/160520453-13b4954e-b689-41a0-9ccf-721dd733daf8.png">
 
 # Copying Text
 
