@@ -18,7 +18,11 @@ The arrow keys are mapped to the cursor keys and can be used for navigation.
 
 # Finger Icon
 
+This toggles the behavior of touches on the terminal, but it depends on the kind of application that is running.
+
 On the default state of the terminal, motion gestures on the terminal will translate into scrolling the history buffer back and forth, but if you turn on this button, panning gestures will be translated into cursor moving operations.
+
+When the terminal is running a mouse aware (touch aware in this case) application, the default will send the pan gestures as cursor movement, otherwise they are used to trigger the selection mechanism.
 
 # Keyboard Icon
 
