@@ -2,6 +2,7 @@ To minimize battery consumption, iOS and iPadOS generally prevent applications f
 
 This poses a problem for users of terminal applications that context switch among different applications and could be frustrating to users.   SwiftTermApp offers a couple of options to this problem: keeping the application alive via geo-location updates, or using terminal restoring capabilities using tmux.
 
+The current version of SwiftTermApp (anything available after April 11th, 2023) has a small band-aid that will keep connections alive for 30 seconds without using location tracking - this is as much as iOS will give us by default.
 
 # Keeping SwiftTermApp running with geo-location updates
 
